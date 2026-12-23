@@ -1,0 +1,12 @@
+# Never commit private keys, pairing blobs, or biometric data!
+*.bin
+*.png
+*.pgm
+*.npz
+*.log
+*.exe
+templates/
+python-validity/
+__pycache__/
+*.pyc
+.DS_Store
